@@ -30,7 +30,7 @@
 * index on `title`, `plain_txt_body`, `rich_txt_body`              
 * `notebook_id` references `users`
 
-##`Notebooks`
+## `Notebooks`
 -------------------------------------------------
 **column name**   |  **data type** |**details**
 ----------------|-----------|--------------
