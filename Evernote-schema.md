@@ -23,7 +23,7 @@
 `rich_txt_body`   | text     | not null                  
 `created_time`    | datetime | not null                    
 `updated_time`    | datetime | not null                      
-`notebook_id`     | integer  | not null, foreign key 
+`notebook_id`     | integer  | foreign key 
 
 -------------------------------------------------
 
