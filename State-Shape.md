@@ -1,4 +1,4 @@
-# State Shape
+
 ```JS
 {
  entities: {
