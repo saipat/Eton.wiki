@@ -59,7 +59,26 @@
 `tag_id`        | integer   | not null, foreign key, unique                       
 `note_id`       | integer   | not null, foreign key, unique                   
 `created_time`  | datetime  | not null                                                         
-`updated_time`  | datetime  | not null                           
+`updated_time`  | datetime  | not null      
+
+
+
+
+**Associations**       
+      
+users has many notebooks.
+
+note belongs to notebooks.
+note has many tags.
+
+notebook has many notes.
+notebook belongs to a user.
+
+tags has many notes.
+
+
+
+                     
  
 
 
