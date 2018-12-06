@@ -24,3 +24,42 @@
 `created_time`    | datetime | not null                    
 `updated_time`    | datetime | not null                      
 `notebook_id`     | integer  | not null, foreign key 
+
+-------------------------------------------------
+
+`Notebook`
+-------------------------------------------------
+**column name**   |  **data type** |**details**
+-------------------------------------------------
+`notebook_id`   | integer   | not null, primary key 
+`name`          | string    | not null, indexed, unique
+`user_id`       | integer   | not null, foreign key
+`created_time`  | datetime  | not null    
+`updated_time`  | datetime  | not null        
+             
+-------------------------------------------------
+
+
+`Tags`
+-------------------------------------------------
+**column name**   |  **data type** |**details**
+-------------------------------------------------
+`tag_id`        | integer   | not null, primary key, unique                 
+`created_time`  | datetime  | not null                
+`updated_time`  | datetime  | not null   
+
+-------------------------------------------------
+
+
+`Tags_note`
+-------------------------------------------------
+**column name**   |  **data type** |**details**
+-------------------------------------------------
+`tag_id,        | integer   | not null, foreign key, unique
+`note_id`       | integer   | not null, foreign key, unique
+`created_time`  | datetime  | not null    
+`updated_time`  | datetime  | not null       
+ 
+
+
+
