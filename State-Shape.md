@@ -4,24 +4,24 @@
     entities: {
         users: {
             1: {    
-            id: 1,
-            username: 'bugs',
-            email: 'bugs@icloud.com'
+                id: 1,
+                username: 'bugs',
+                email: 'bugs@icloud.com'
             }
             2: {
-            id: 2,
-            username: 'mrbean',
-            email: 'mrbean.teddy@icloud.com'
+                id: 2,
+                username: 'mrbean',
+                email: 'mrbean.teddy@icloud.com'
             }
             3: {
-            id: 2,
-            username: 'scooby',
-            email: 'scooby.doo@icloud.com'
+                id: 2,
+                username: 'scooby',
+                email: 'scooby.doo@icloud.com'
             }
             4: {
-            id: 4,
-            username: 'shaggy',
-            email: 'shaggy@icloud.com'
+                id: 4,
+                username: 'shaggy',
+                email: 'shaggy@icloud.com'
             }
         }
         notes: {
