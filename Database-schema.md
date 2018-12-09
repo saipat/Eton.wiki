@@ -21,8 +21,7 @@
 **column name**   |  **data type** |**details**
 ------------------|----------|----------------------
 `id`              | integer  | not null, primary key          
-`title`           | string   | not null     
-`user_id`         | integer  | not null, foreign key           
+`title`           | string   | not null               
 `notebook_id`     | integer  | not null, foreign key 
 `plain_txt_body`  | text     | not null           
 `rich_txt_body`   | text     | not null                  
