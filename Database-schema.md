@@ -31,7 +31,7 @@
 * index on `title`, `plain_txt_body`, `rich_txt_body`
 * `belongs_to` `notebook`
 
-##`Notebooks`
+## `Notebooks`
 
 **column name** |  **data type** |  **details**
 ----------------|----------------|--------------
