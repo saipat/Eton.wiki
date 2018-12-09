@@ -24,8 +24,6 @@
 `created_time`    | datetime | not null                    
 `updated_time`    | datetime | not null                      
 `notebook_id`     | integer  | not null, foreign key 
-`created_time`    | datetime | not null    
-`updated_time`    | datetime | not null    
 
 * index on `title`, `plain_txt_body`, `rich_txt_body`              
 * `notebook_id` references `users`
@@ -46,7 +44,8 @@
 -------------------------------------------------
 **column name**   |  **data type** |**details**
 ----------------|-----------|--------------
-`tag_id`        | integer   | not null, primary key, unique                           
+`tag_id`        | integer   | not null, primary key, unique    
+`user_id`       | integer   | not null, foreign Key                       
 `tag_name`      | string    | not null, unique                           
 `created_time`  | datetime  | not null                                 
 `updated_time`  | datetime  | not null  
