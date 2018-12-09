@@ -56,14 +56,17 @@
         }
         notebooks: {
             21: {
+                id: 21,
                 name: 'Cartoons',
                 user_id: 1
             }
             22: {
+                id: 22,
                 name: 'Fun Time',
                 user_id: 2
             }
             23: {
+                id: 23
                 name: 'Think',
                 user_id: 3
             }
@@ -71,7 +74,7 @@
         tags: {
             31: {
                 id: 31,
-                id: 1,
+                user_id: 1,
                 tag_name: 'bean'
             }
             32: {
