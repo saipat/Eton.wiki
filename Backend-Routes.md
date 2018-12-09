@@ -9,7 +9,7 @@
 
 ## `session`
 
-* `POST /api/session` `- Log in
+* `POST /api/session`  - Log in
 * `DLETE /api/session` - Log out
 
 ## `notes`
