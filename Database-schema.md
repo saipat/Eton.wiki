@@ -1,6 +1,6 @@
--------------------------------------------------
+
 ## `Users`
------------------------------------------------
+
 **column name**   | **data type** | **details**
 ------------------|---------------|--------------
 `id`              |   integer     | not null, primary key    
@@ -17,7 +17,7 @@
 
 
 ## `Notes`
--------------------------------------------------
+
 **column name**   |  **data type** |**details**
 ------------------|----------|--------------
 `id`              | integer  | not null, primary key          
@@ -32,7 +32,7 @@
 * `belongs_to` `notebook`
 
 ##`Notebooks`
--------------------------------------------------
+
 **column name** |  **data type** |  **details**
 ----------------|----------------|--------------
 `id`            |     integer    |  not null, primary key             
@@ -46,9 +46,9 @@
 * `has_many` `notes` `dependent` `destroy`
 
 ## `Tags`
--------------------------------------------------
+
 **column name**   |  **data type** |**details**
-----------------|-----------|--------------
+----------------|-----------|-------------------
 `tag_id`        | integer   | not null, primary key, unique  
 `user_id`       | integer   | not null, foreign key                  
 `tag_name`      | string    | not null                          
@@ -59,7 +59,7 @@
 * `belongs_to` `users`
 
 ## `Tags_notes`
--------------------------------------------------
+
 **column name** |**data type** |**details**
 ----------------|--------------|--------------------                   
 `tag_id`        |    integer   | foreign key, unique                                    
