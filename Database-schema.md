@@ -11,7 +11,6 @@
 `updated_time`    |   datetime    | not null  
 
 * index on `username`, `email`, `session_token` 
-* `has_many` `notes`
 * `has_many` `notebooks` 
 * `has_many` `tags` 
 
@@ -29,7 +28,6 @@
 `updated_time`    | datetime | not null                      
 
 * index on `title`, `plain_txt_body`, `rich_txt_body`              
-* `belongs_to` `user`
 * `belongs_to` `notebook`
 
 ## `Notebooks`
