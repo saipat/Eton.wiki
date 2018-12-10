@@ -1,25 +1,26 @@
 
 ###   1. New account creation, login, and guest/demo login
 ###   2. Hosting on Heroku
-###   3. Creating a new Note
+###   3. New Note
+* User can create a new note
 * Adequate styling
 ###   4. Notes
-* Listing all notes
-* Edit or delete a note
+* Users can list all notes
+* Users can edit or delete a note
 * Adequate styling
 ###   5. NoteBooks
-* Listing all notebooks
-* Creating a new notebook
-* Renaming or deleting a new notebook
-* Listing all notes for a specific notebook
+* Users can list all notebooks
+* Users can create a new notebook
+* Users can rename or delete a new notebook
+* Users can list all notes for a specific notebook
 * Adequate styling
 ###  6. Tags
-* Listing all tags in alphabetical order
-* Listing all notes for a specific tag
-* Deleting a tag
+* Users can list all tags in alphabetical order
+* Users can list all notes for a specific tag
+* Users can delete a tag
 * Adequate styling
 ###  7. Rich text editing
-* Using rich text editor to modify documents
+* Users can use rich text editor to create/modify documents
 * Adequate styling
 ###  8. Bonus
 * Crating a Search
