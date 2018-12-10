@@ -26,7 +26,7 @@
 * Users can use rich text editor to create/modify documents
 * Adequate styling
 ###  8. Bonus
-* Crating a Search
+* Creating a Search
 * Setting Reminders
 * Auto save
 ###  9. A production README
