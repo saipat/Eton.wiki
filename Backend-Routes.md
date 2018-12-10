@@ -18,14 +18,14 @@
 * `GET /api/notes/:id`                      - Will return the specific note by id     
 * `GET /api/notes/tags/:tag_id`             - Will return notes for the specific tag_id 
 * `GET /api/notes/notebooks/:notebook_id`   - Will return notes for the specific notebook_id 
-* `POST /api/notes`                         - Creates a new note                  
+* `POST /api/notes/new`                         - Creates a new note                  
 * `PATCH /api/notes/:id`                    - Edits the specified note                       
 * `DELETE /api/notes/:id`                   - Deletes the specified note                   
 
 ## `notebooks`
 
 * `GET /api/notebooks`             - Returns a list of all notebooks created by the user and the count of notes         
-* `POST /api/notebooks`              - Creates a new notebook                            
+* `POST /api/notebooks/new`              - Creates a new notebook                            
 * `PATCH /api/notebooks/:id`         - Edits the specified notebook(Rename the notebook)                         
 * `DELETE /api/notebooks/:id`        - Deletes the specified notebook and its associated notes                       
 
