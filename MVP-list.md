@@ -1,5 +1,8 @@
 
 ###   1. New account creation, login, and guest/demo login
+* Users can sign up, sign in, log out
+* Users can use a demo login to try the site
+* Users cannot view or make notes without signing in
 ###   2. Hosting on Heroku
 ###   3. New Note
 * User can create a new note
