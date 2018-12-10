@@ -1,8 +1,9 @@
+## **Component Layout**
 * Root
     * App
         * Sidebar
             * Logo with username
-            * New Note botton
+            * New Note button
             * All Notes button
             * Notebooks dropdown
                 * Default notebook - inbox
@@ -10,9 +11,9 @@
         * Main Component
             * All Notes Bar (NotesListIndex)
                 * Title
-                * Sort by, tags and three dots icons
+                * Counts on the left side and sort by, tags and three dots icons on the right side
                 * NotesListItem
-                    * Tile 
+                    * Title 
                     * Preview
                     * Time updated
             * Rich text editor
@@ -21,3 +22,4 @@
                 * Title
                 * Content area
             * Footer to add tag
+
