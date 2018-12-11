@@ -36,7 +36,7 @@
 **column name** |  **data type** |  **details**
 ----------------|----------------|--------------
 `id`            |     integer    |  not null, primary key             
-`name`          |     string     |  not null, unique                    
+`name`          |     string     |  not null              
 `user_id`       |     integer    |  not null, foreign key                    
 `created_time`  |     datetime   |  not null                                 
 `updated_time`  |     datetime   |  not null               
