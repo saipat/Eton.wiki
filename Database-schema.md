@@ -7,7 +7,7 @@
 `username`        |   string      | not null, unique      
 `email`           |   string      | not null, unique       
 `password_digest` |   string      | not null    
-`sessiontoken`    |   string      | not null, unique  
+`session_token`   |   string      | not null, unique  
 `created_time`    |   datetime    | not null    
 `updated_time`    |   datetime    | not null  
 
@@ -49,7 +49,7 @@
 
 **column name**   |  **data type** |**details**
 ----------------|-----------|-------------------
-`tag_id`        | integer   | not null, primary key, unique  
+`id`            | integer   | not null, primary key  
 `user_id`       | integer   | not null, foreign key                  
 `tag_name`      | string    | not null                          
 `created_time`  | datetime  | not null                                 
@@ -61,8 +61,8 @@
 ## `Tags_notes`
 
 **column name** |**data type** |**details**
-----------------|--------------|--------------------  
-`id`            |    integer   | primary key             
+----------------|--------------|--------------------    
+`id`            |    integer   | primary key                         
 `tag_id`        |    integer   | foreign key, unique                                    
 `note_id`       |    integer   | not null, foreign key, unique                                 
 `created_time`  |    datetime  | not null                         
