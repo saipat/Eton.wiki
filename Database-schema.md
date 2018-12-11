@@ -61,7 +61,8 @@
 ## `Tags_notes`
 
 **column name** |**data type** |**details**
-----------------|--------------|--------------------                   
+----------------|--------------|--------------------  
+`id`            |    integer   | primary key             
 `tag_id`        |    integer   | foreign key, unique                                    
 `note_id`       |    integer   | not null, foreign key, unique                                 
 `created_time`  |    datetime  | not null                         
