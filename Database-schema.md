@@ -50,7 +50,7 @@
 **column name**   |  **data type** |**details**
 ----------------|-----------|-------------------
 `id`            | integer   | not null, primary key  
-`user_id`       | integer   | not null, foreign key                  
+`user_id`       | integer   | not null, foreign key, unique                  
 `tag_name`      | string    | not null                          
 `created_time`  | datetime  | not null                                 
 `updated_time`  | datetime  | not null  
