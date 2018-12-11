@@ -6,8 +6,8 @@
 ## Note Component
 * `/notes `                      -  List of all `Notes`
     * `/:id`                     -  Show, Update and Delete a `Note`
-    * `/notebooks/:notebook_id`  -  List of `Notes` for the specific `notebook_id`
-    * `/tags/:tag_id `           -  List of `Notes` for specific `tag_id`
+    * `/notebooks/:notebookId`  -  List of `Notes` for the specific `notebook_id`
+    * `/tags/:tagId `           -  List of `Notes` for specific `tag_id`
     * `/new `                    -  Create a new `Note`
 
 ## NoteBook Component
