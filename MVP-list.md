@@ -1,3 +1,4 @@
+Eton is a Evernote clone that helps you capture and prioritize ideas, projects, and to-do lists, so nothing falls through the cracks.
 
 ###   1. New account creation, login, and guest/demo login
 * Users can sign up, sign in, log out
