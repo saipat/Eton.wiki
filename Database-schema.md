@@ -55,8 +55,8 @@
 `created_time`  | datetime  | not null                                 
 `updated_time`  | datetime  | not null  
 
-* index on `tag_name`, [`user_id`,`tag_name`]
-* uniqueness to [`user_id`,`tag_name`]
+* index on `tag_name`
+* index on [`user_id`,`tag_name`], unique: true
 * `belongs_to` `users`
 
 ## `Tags_notes`
