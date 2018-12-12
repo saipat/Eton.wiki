@@ -50,12 +50,13 @@
 **column name**   |  **data type** |**details**
 ----------------|-----------|-------------------
 `id`            | integer   | not null, primary key  
-`user_id`       | integer   | not null, foreign key, unique                  
+`user_id`       | integer   | not null, foreign key          
 `tag_name`      | string    | not null                          
 `created_time`  | datetime  | not null                                 
 `updated_time`  | datetime  | not null  
 
-* index on `tag_name`
+* index on `tag_name`, [`user_id`,`tag_name`]
+* uniqueness to [`user_id`,`tag_name`]
 * `belongs_to` `users`
 
 ## `Tags_notes`
