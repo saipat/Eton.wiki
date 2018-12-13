@@ -41,7 +41,7 @@
 `created_time`  |     datetime   |  not null                                 
 `updated_time`  |     datetime   |  not null               
 
-* index on `name`, `user_id`
+* index on `user_id`
 * `belongs_to` `users`
 * `has_many` `notes` `dependent` `destroy`
 
