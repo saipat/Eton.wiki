@@ -3,7 +3,7 @@
 Evernote helps you capture and prioritize ideas, projects, and to-do lists, so nothing falls through the cracks.
 This full stack project is a clone of Evernote.
 
-[Eton](Eton)
+[Eton ](https://eton-fsp.herokuapp.com/#/)
 
 ###  **Full stack project proposal**
 
