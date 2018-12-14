@@ -8,7 +8,7 @@
             * Notebooks dropdown
                 * Default notebook - inbox
             * Tags button
-        * Main Component
+        * Note Component
             * All Notes Bar (NotesListIndex)
                 * Title
                 * Counts on the left side and sort by, tags and three dots icons on the right side
@@ -22,4 +22,6 @@
                 * Title
                 * Content area
             * Footer to add tag
+        * NotebookIndex Component
+            * NotebookIntexItem Component
 
