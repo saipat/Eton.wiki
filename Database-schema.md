@@ -70,8 +70,8 @@
 `updated_time`  |   datetime   | not null                    
 
 * index on `[tag_ig, note_id]` `unique: true`
-* `tags` `belongs_to` `notes`
-* `notes` `belongs_to` `tags`
+* `tag` `belongs_to` `notes`
+* `note` `belongs_to` `tags`
 
 
 
