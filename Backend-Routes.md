@@ -16,8 +16,8 @@
 
 * `GET /api/notes`                          - Returns a list of all notes created by the user        
 * `GET /api/notes/:id`                      - Will return the specific note by id     
-* `GET /api/tags/:tag_id`                   - Will return notes for the specific tag_id 
-* `GET /api/notebooks/:notebook_id`         - Will return notes for the specific notebook_id 
+* `GET /api/tags/:tag_id/notes`                   - Will return notes for the specific tag_id 
+* `GET /api/notebooks/:notebook_id/notes`         - Will return notes for the specific notebook_id 
 * `POST /api/notes/new`                     - Creates a new note                  
 * `PATCH /api/notes/:id`                    - Edits the specified note                       
 * `DELETE /api/notes/:id`                   - Deletes the specified note                   
